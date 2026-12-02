@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Aalign</title>
+    <meta name="description" content="Contact The Aalign and book a conversation through Calendly.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">The <span>Aalign.</span></a>
+    <nav>
+        <a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="work.html">Our Work</a>
+<a href="team.html">Meet the Team</a>
+        <a href="contact.html" class="nav-button">Let's Talk ↗</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+</header>
+
+<main>
+
+<section class="page-hero">
+    <div class="section-label">CONTACT THE AALIGN</div>
+    <h1>Tell Us the Vision.<br><span>We'll Help Align It.</span></h1>
+    <p>Whether you are exploring marketing, sales support or a new digital experience, let's start with a conversation.</p>
+</section>
+
+<section class="inner-section">
+    <div class="contact-layout">
+        <div>
+            <div class="section-label">LET'S TALK</div>
+            <h2>Every good idea<br><span>starts somewhere.</span></h2>
+            <p>Share a little about your business, your goals or the challenge you are working through. We can explore what a useful next step might look like.</p>
+            <div class="contact-grid">
+                <article class="contact-card"><div class="card-number">01</div><h3>Marketing</h3><p>Brand direction, content and communication.</p></article>
+                <article class="contact-card"><div class="card-number">02</div><h3>Sales</h3><p>Lead generation, outreach and business development.</p></article>
+                <article class="contact-card"><div class="card-number">03</div><h3>Websites</h3><p>Design, development and digital experiences.</p></article>
+            </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+            <label for="contact-name">Your name
+                <input id="contact-name" name="name" type="text" placeholder="Your name" autocomplete="name" required>
+            </label>
+            <label for="contact-email">Email address
+                <input id="contact-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            </label>
+            <label for="contact-focus">What would you like to discuss?
+                <select id="contact-focus" name="focus" required>
+                    <option value="">Choose an area</option>
+                    <option>Marketing</option><option>Sales &amp; Business Development</option>
+                    <option>Website Design &amp; Development</option><option>Something else</option>
+                </select>
+            </label>
+            <label for="contact-message">Tell us a little about it
+                <textarea id="contact-message" name="message" rows="5" placeholder="A few details about your goals..." required></textarea>
+            </label>
+            <button type="submit" class="primary-button">Prepare Enquiry ↗</button>
+            <p class="form-note" id="form-note" role="status">This form is a front-end draft and is not connected to email yet. Please use the booking calendar below to contact us directly.</p>
+        </form>
+    </div>
+</section>
+
+<section class="inner-section calendly-section" style="background:#EADBC4;">
+    <div class="section-label">BOOK A CONVERSATION</div>
+    <div class="inner-two-column">
+        <div><h2>Choose a time<br><span>that works for you.</span></h2></div>
+        <div><p>View available times and book a conversation directly through our Calendly calendar.</p><a class="primary-button" href="https://calendly.com/hello-theaalign" target="_blank" rel="noopener">Open Calendly ↗</a></div>
+    </div>
+    <div class="calendly-wrap">
+        <div class="calendly-inline-widget" data-url="https://calendly.com/hello-theaalign" style="min-width:320px;height:760px;"></div>
+    </div>
+</section>
+
+<section class="inner-cta">
+    <div class="section-label">THE NEXT STEP</div>
+    <h2>Let's make room<br><span>for a new possibility.</span></h2>
+    <p>We look forward to hearing what you have in mind.</p>
+    <a href="https://calendly.com/hello-theaalign" class="light-button" target="_blank" rel="noopener">Book Your Call ↗</a>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="index.html" class="logo footer-logo">The <span>Aalign.</span></a>
+            <p>Where vision meets strategy. Bringing marketing, sales and digital experiences together.</p>
+        </div>
+        <div class="footer-links">
+            <h4>Explore</h4>
+            <a href="index.html">Home</a><a href="about.html">About Us</a>
+            <a href="services.html">Services</a><a href="work.html">Our Work</a>
+        </div>
+        <div class="footer-links">
+            <h4>Discover</h4>
+            <a href="team.html">Meet the Team</a><a href="contact.html">Contact Us</a>
+        </div>
+        <div class="footer-links">
+            <h4>Connect</h4><a href="contact.html">Let's Talk ↗</a>
+            <a href="https://calendly.com/hello-theaalign" target="_blank" rel="noopener">Book a Call ↗</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 The Aalign. All Rights Reserved.</p>
+        <p>Where Vision Meets Strategy.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+</body>
+</html>
